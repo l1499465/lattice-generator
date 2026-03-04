@@ -1,0 +1,17 @@
+{
+  "structure_type": "gyroid",
+  "unit_cell_mm": 1.8,
+  "wall_thickness_mm": 0.4,
+  "porosity": 0.55,
+  "base_geometry": "cube",
+  "cube_size_mm": [10.0, 10.0, 10.0],
+  "gradient": {
+    "enabled": false
+  },
+  "build_direction": "z",
+  "output_name": "gyroid_规范版",
+  "version": "v1.0",
+  "export_stl": true,
+  "export_step": false,
+  "mesh_resolution": 120
+}

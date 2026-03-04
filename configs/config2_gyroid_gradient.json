@@ -1,0 +1,24 @@
+{
+  "structure_type": "gyroid",
+  "unit_cell_mm": 2.5,
+  "wall_thickness_mm": 0.5,
+  "porosity": 0.50,
+  "base_geometry": "cube",
+  "cube_size_mm": [12.0, 12.0, 12.0],
+  "gradient": {
+    "enabled": true,
+    "direction": "z",
+    "gradient_type": "linear",
+    "segments": [
+      [0.0, 0.65],
+      [0.5, 0.55],
+      [1.0, 0.45]
+    ]
+  },
+  "build_direction": "z",
+  "output_name": "gyroid_gradient",
+  "version": "v1.0",
+  "export_stl": true,
+  "export_step": true,
+  "mesh_resolution": 120
+}

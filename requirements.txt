@@ -1,0 +1,19 @@
+# Web 界面
+streamlit>=1.28.0
+
+# 核心依赖
+numpy>=1.24.0
+scipy>=1.10.0
+pydantic>=2.0.0
+pyyaml>=6.0
+
+# 网格生成与处理
+scikit-image>=0.21.0
+trimesh>=3.23.0
+pyvista>=0.42.0
+
+# 可选：STEP 导出（如果安装失败可跳过）
+# pythonocc-core>=7.7.0
+
+# 可视化（可选）
+matplotlib>=3.7.0

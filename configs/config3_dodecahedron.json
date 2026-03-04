@@ -1,0 +1,17 @@
+{
+  "structure_type": "dodecahedron",
+  "unit_cell_mm": 2.0,
+  "wall_thickness_mm": 0.6,
+  "porosity": 0.55,
+  "base_geometry": "cube",
+  "cube_size_mm": [10.0, 10.0, 10.0],
+  "gradient": {
+    "enabled": false
+  },
+  "build_direction": "z",
+  "output_name": "dodecahedron_medium",
+  "version": "v1.0",
+  "export_stl": true,
+  "export_step": false,
+  "mesh_resolution": 100
+}
